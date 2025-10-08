@@ -1,0 +1,63 @@
+.para{
+  margin-bottom: 40px;
+  margin-left: 1100px;
+  font-weight: bold;
+  font-size: 20px;
+}
+.btn{
+  margin-top: 40px;
+   background: linear-gradient(135deg, #ff8c42, #ff5c00);
+    box-shadow: 0 4px 10px rgba(255, 120, 40, 0.5);
+   margin-left: 50px;
+   border: 2px solid black;
+
+}
+.head1{
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  
+}
+#input{
+ margin-bottom: 40px;
+  margin-left: 400px;
+  font-weight: bold;
+  font-size: 20px;
+  width: 150px;
+}
+.button{
+   margin-bottom: 40px;
+  margin-left: 400px;
+width: 100px;
+    border: 2px solid black;
+
+    background: linear-gradient(135deg, #ff8c42, #ff5c00);
+    box-shadow: 0 4px 10px rgba(255, 120, 40, 0.5);
+  
+}
+
+
+    body {
+      background-color: rgb(189, 114, 114);
+    font-family: Arial, sans-serif;
+  }
+
+  /* ye poora section fix karega left side */
+  .score-box {
+    position: absolute;     /* position fix karne ke liye */
+    top: 200px;             /* upar se distance */
+    left: 800px;             /* left side se distance */
+    text-align: left;
+  }
+
+  .score {
+    
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-block;
+  }
+
+  p {
+    margin: 5px 0;
+  }
